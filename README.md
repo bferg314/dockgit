@@ -16,9 +16,11 @@ You need Go 1.26 or newer, `git`, and the `docker` CLI with Compose (Docker Desk
 go install github.com/bferg314/dockgit/cmd/dockgit@latest
 ```
 
+This puts `dockgit` in `$(go env GOPATH)/bin` (`~/go/bin`, or `%USERPROFILE%\go\bin` on Windows). Make sure that folder is on your PATH.
+
 Or download a binary for Linux, macOS or Windows from the [releases page](https://github.com/bferg314/dockgit/releases) and put it on your PATH.
 
-This puts `dockgit` in `$(go env GOPATH)/bin` (`~/go/bin`, or `%USERPROFILE%\go\bin` on Windows). Make sure that folder is on your PATH. dockgit talks to Docker through the `docker` command, so whatever context, `DOCKER_HOST` and credentials work in your shell work here too.
+dockgit talks to Docker through the `docker` command, so whatever context, `DOCKER_HOST` and credentials work in your shell work here too.
 
 ## Tabs
 
